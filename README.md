@@ -1,3 +1,61 @@
+
+# Company Management System
+
+A simple Laravel-based application to manage multiple companies.  
+Users can create, update, and switch between companies.  
+All data and actions (like invoices, projects, etc.) are scoped to the active company.
+
+
+
+
+## 🚀 Features
+- **Auth:** Laravel Breeze
+- User authentication (only logged-in users can manage companies)
+- Create, edit, and delete companies
+- Toggle company **active/inactive**
+- Scoped data to the currently active company
+- Dashboard to view all companies
+
+
+
+Install dependencies
+composer install
+
+
+
+
+How to Set Up Laravel Project (company-manage)
+git clone https://github.com/Mannudeveloper/company-manage.git
+cd company-manage
+Install dependencies
+-composer install 
+-npm install
+-npm run dev
+
+
+
+create databse connection
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=company_manage
+DB_USERNAME=root
+DB_PASSWORD=
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
